@@ -85,9 +85,8 @@ Aynı karşılaştırmayı kendi sahnelerinizde [`araclar/`](araclar/README.md) 
 - **Malzeme çevirisi yaklaşıktır.** Blender'la birebir aynı sonuç yalnız gürültü dokusu, Principled Hair ve B-spline/Cardinal rampalar
   için garanti edilir (köprü yolunda). Voronoi, Wave, Magic, Brick, diğer gürültü türleri ve bazı BSDF'ler çekirdeğin kendi
   yaklaşıklarıyla çizilir. Add/Mix Shader karışımları tek bir yüzey modeline indirgenir.
-- **Platform:** yalnız Linux x64, OpenGL 4.6 ve EGL. Yalnızca NVIDIA GTX 1650 Mobile 4 GB + 16 GB DDR4 üzerinde test edildi;
-  AMD/Intel sürücüleri denenmedi.
-- **Bellek:** çok büyük sahnelerde tepe RAM 8 GB hedefini aşabilir (Cosmos ≈ 12 GB; 6.5 GB'lık USD yüklemesi).
+- **Platform:** yalnız Linux x64, OpenGL 4.6 ve EGL ile Yalnızca NVIDIA GTX 1650 Mobile 4 GB + 16 GB DDR4 üzerinde test edildi;
+  AMD/Intel sürücüleri vesistemler denenmedi.
 - **Saç maliyeti:** saç malzemesindeki pahalı düğümler (ör. gürültü) her saç parçasında hesaplanır; saçlı sahnelerde süreyi belirgin artırabilir.
 - **Süper hızlı kip:** tek yinelemeli olduğundan ince ayrıntı ve saç yoğunluğu azalır; süzgeç hareketsiz görüntü için ayarlıdır.
 - **İki aktarım yolu farklıdır:** Blender içindeki doğrudan aktarım (`akis_cpp` eklentisi) yalnız Principled BSDF değerlerini, basit saç
