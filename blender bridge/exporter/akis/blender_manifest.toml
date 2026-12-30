@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+
+id = "akis"
+version = "1.7.0"
+name = "AKIŞ Render"
+tagline = "Voksel ışık akışı GI, sıvılar ve hacimsel sis ile GPU render motoru"
+maintainer = "hvkmjij"
+type = "add-on"
+tags = ["Render"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:CC0-1.0"]

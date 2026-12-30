@@ -1,0 +1,41 @@
+AKIŞ Renderer — Blender köprüsü
+Copyright (C) 2026 hvkmjij
+GPL-3.0-or-later (bkz. LICENSE)
+
+Üçüncü taraf atıfları
+=====================
+
+Bu köprü Blender ile birlikte çalışır ve aşağıdaki kaynaklardan türetilmiş ya da onlara dayanan parçalar içerir.
+Bu parçalar yalnızca köprüdedir; CC0 çekirdeğe (akisrenderer.cpp/) girmez.
+
+1. Blender
+   https://www.blender.org — Copyright (C) Blender Authors / Blender Foundation
+   Lisans: GNU GPL v2.0 ya da sonrası (GPL-2.0-or-later)
+   - Köprü Blender'ın Python API'sini (bpy, mathutils) ve Blender'ın gömülü USD (pxr) modülünü kullanır.
+   - exporter/akis/blnodes.py içindeki gürültü dokusu (Perlin gradyan gürültüsü, 0.9820 ölçeği, fBm, renk
+     kanalları için karma tabanlı kaymalar), Blender'ın gürültü dokusu uygulamasını izler.
+   - Renk rampası tabloları Blender'ın kendi ColorRamp.evaluate() işlevi çağrılarak üretilir (kod kopyalanmaz).
+
+2. Cycles
+   https://www.cycles-renderer.org — Copyright (C) Blender Foundation / Blender Authors
+   Lisans: Apache License 2.0 (tam metin: LICENSES/Apache-2.0.txt)
+   - exporter/akis/blnodes.py içindeki Principled Hair dönüşümleri (renk/melanin/soğurma → σ dönüşümü,
+     uzunlamasına varyans, rastgele pürüzlülük çarpanı, ışın görünürlüğü davranışı) Cycles çekirdeğindeki
+     principled hair ve gürültü uygulamalarından okunarak yeniden yazılmıştır. Değişiklik: GLSL'e çevrildi ve
+     AKIŞ'ın saç modeline uyarlandı.
+   - Bu dönüşümler şu yayınlara dayanır:
+     * M. J.-Y. Chiang, B. Bitterli, C. Tappan, B. Burley, "A Practical and Controllable Hair and Fur Model
+       for Production Path Tracing", Computer Graphics Forum (EGSR), 2016.
+     * E. d'Eon, G. Francois, M. Hill, J. Letteri, J.-M. Aubry, "An Energy-Conserving Hair Reflectance Model",
+       Computer Graphics Forum (EGSR), 2011.
+
+3. Bob Jenkins — lookup3 karma işlevi
+   http://burtleburtle.net/bob/c/lookup3.c — kamu malı (public domain)
+   - blnodes.py'deki bl_hash_* işlevleri lookup3'ün final karıştırmasını kullanır.
+
+4. Ken Perlin — "Improving Noise" (SIGGRAPH 2002): degrade gürültüsü yöntemi.
+
+Ticari markalar
+===============
+Blender, Blender Foundation'ın tescilli ticari markasıdır. Bu proje Blender Foundation ile bağlantılı değildir,
+onun tarafından desteklenmez ya da onaylanmaz; "Blender" adı yalnızca uyumluluğu belirtmek için kullanılır.

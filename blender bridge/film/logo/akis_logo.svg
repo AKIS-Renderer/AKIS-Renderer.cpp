@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="akis" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#38d6ff"/>
+      <stop offset="0.5" stop-color="#8a6bff"/>
+      <stop offset="1" stop-color="#ffb547"/>
+    </linearGradient>
+    <linearGradient id="akis2" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#38d6ff"/>
+      <stop offset="1" stop-color="#ffb547"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="400" fill="#0b0d12"/>
+  <!-- işaret: üç akış şeridi, tepe noktasında birleşen A -->
+  <g transform="translate(60,40)" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M20 320 Q70 160 160 20 Q250 160 300 320" stroke="url(#akis)" stroke-width="26"/>
+    <path d="M70 320 Q110 190 160 90 Q210 190 250 320" stroke="url(#akis2)" stroke-width="16" opacity="0.85"/>
+    <path d="M115 320 Q140 230 160 170 Q180 230 205 320" stroke="url(#akis)" stroke-width="9" opacity="0.7"/>
+    <path d="M92 232 Q160 196 228 232" stroke="url(#akis2)" stroke-width="18"/>
+  </g>
+  <circle cx="220" cy="60" r="11" fill="#ffffff" filter="url(#glow)"/>
+  <!-- yazı -->
+  <text x="440" y="225" font-family="DejaVu Sans" font-weight="bold" font-size="150" fill="#f3f1ec" letter-spacing="6">AKIŞ</text>
+  <text x="446" y="322" font-family="DejaVu Sans" font-weight="normal" font-size="52" fill="#8fa3b8" letter-spacing="18">RENDERER</text>
+  <text x="446" y="366" font-family="DejaVu Sans" font-size="26" fill="#5c6b7c" letter-spacing="2">GPU path tracing · Blender bridge · USD</text>
+</svg>

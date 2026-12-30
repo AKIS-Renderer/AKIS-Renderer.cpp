@@ -1,0 +1,9 @@
+# derleme çıktıları (Kurulum adımlarıyla üretilir)
+akisrenderer.cpp/build/
+blender bridge/akis_cpp.zip
+blender bridge/akis_cpp/lib/*.so
+__pycache__/
+*.pyc
+# test çıktıları
+blender bridge/tests/out/
+*.blend1

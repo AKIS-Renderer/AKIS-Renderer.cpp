@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "akis_cpp"
+version = "3.0.0"
+name = "AKIŞ C++"
+tagline = "Hafif, hızlı GPU görüntüleyici (CC0 çekirdek)"
+maintainer = "hvkmjij"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 hvkmjij"]
+platforms = ["linux-x64"]
+[permissions]
+files = "libakis.so çekirdek kitaplığını yükler"
