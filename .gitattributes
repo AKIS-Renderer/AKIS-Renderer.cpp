@@ -1,3 +1,2 @@
 docs/** linguist-vendored
-"blender bridge/**" linguist-vendored
-araclar/** linguist-vendored
+*.py linguist-vendored
