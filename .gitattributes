@@ -1,5 +1,10 @@
-# Önce tüm dosyaları dil istatistiğinden hariç tut
+# Önce tüm dosyaları hariç tut
 * linguist-vendored
 
-# Sadece akisrenderer.cpp dizininin altındaki dosyaları analize dahil et
+# Klasörlerin kendisinin hariç tutulmasını engelle (Git'in alt klasörlere inebilmesi için şarttır)
+!*/
+
+# Sadece akisrenderer.cpp içindeki dosyaları analize dahil et ve dilini sabitle
 akisrenderer.cpp/** -linguist-vendored
+akisrenderer.cpp/** linguist-language=C++
+
